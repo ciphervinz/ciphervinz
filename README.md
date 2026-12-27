@@ -10,7 +10,7 @@
 
 ## 👋 About Me
 
-**Name:** Vinz
+**Name:** Raphael Vinz Tiña
 
 **Studying:** BSIT @ CvSU CCAT 🇵🇭
 
@@ -32,7 +32,7 @@ ciphervinz@ccat:~$ ./status.sh
 [*] current node: Fundamental IT Skills
 ```
 
-## 🧭 The Path
+## The Path
 
 Guided by [roadmap.sh/cyber-security](https://roadmap.sh/cyber-security).
 
@@ -43,7 +43,7 @@ flowchart LR
     class A now
 ```
 
-## 📡 Current Module: Fundamental IT Skills
+## Current Module: Fundamental IT Skills
 
 | Topic | Status |
 |---|:---:|
@@ -57,7 +57,7 @@ flowchart LR
 
 📍 **[See my full roadmap checklist →](https://github.com/ciphervinz/cybersecurity-roadmap/blob/main/ROADMAP.md)**
 
-## 🛠️ Stack
+## Stack
 
 <div align="center">
 
@@ -82,7 +82,7 @@ flowchart LR
 
 </div>
 
-## 📂 Repositories
+## Repositories
 
 | Repo | What's inside | Status |
 |---|---|:---:|
@@ -94,13 +94,13 @@ flowchart LR
 | [`cs50-sql`](https://github.com/ciphervinz/cs50-sql) | CS50's SQL course work | 🟡 |
 | [`student-score-analyzer`](https://github.com/ciphervinz/student-score-analyzer) | Java Swing lab activity | 🟡 |
 
-## 🎯 Targets
+## Targets
 
 - **Training grounds:** TryHackMe · picoCTF · OWASP Top 10
 - **Free learning:** Cisco Networking Academy badges · Google Cybersecurity Certificate
 - **Cert horizon:** CCNA / CompTIA Security+
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -108,7 +108,7 @@ flowchart LR
 
 </div>
 
-## 💡 Why This Matters
+## Why This Matters
 
 You can't defend what you don't understand. I'm building the foundation first, and picking a specialization once I've earned the right to choose.
 
