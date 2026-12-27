@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vinz&fontSize=70&fontColor=ffffff&desc=Networking%20%E2%80%A2%20Cybersecurity&descSize=20&descAlignY=65)
+![ciphervinz header](assets/header.svg)
 
-[![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=BSIT+student+%40+CvSU+CCAT;Learning+how+networks+work;...then+how+to+defend+them;One+roadmap+box+at+a+time)](https://git.io/typing-svg)
+[![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF66&center=true&vCenter=true&width=600&lines=BSIT+student+%40+CvSU+CCAT;Learning+how+networks+work;...then+how+to+defend+them;One+roadmap+box+at+a+time)](https://git.io/typing-svg)
 
 </div>
 
@@ -21,13 +21,13 @@
 </div>
 
 ```console
-vinz@ccat:~$ whoami
+ciphervinz@ccat:~$ whoami
 BSIT student, Philippines
 
-vinz@ccat:~$ cat focus.txt
+ciphervinz@ccat:~$ cat focus.txt
 networking -> linux -> security
 
-vinz@ccat:~$ ./status.sh
+ciphervinz@ccat:~$ ./status.sh
 [*] spark: restored
 [*] current node: Fundamental IT Skills
 ```
@@ -55,7 +55,7 @@ flowchart LR
 
 <sub>✅ done · 🟡 in progress · ⬜ queued</sub>
 
-📍 **[See my full roadmap checklist →](https://github.com/codevinzae/cybersecurity-roadmap/blob/main/ROADMAP.md)**
+📍 **[See my full roadmap checklist →](https://github.com/ciphervinz/cybersecurity-roadmap/blob/main/ROADMAP.md)**
 
 ## 🛠️ Stack
 
@@ -86,13 +86,13 @@ flowchart LR
 
 | Repo | What's inside | Status |
 |---|---|:---:|
-| [`cybersecurity-roadmap`](https://github.com/codevinzae/cybersecurity-roadmap) | Notes, labs and checkpoints | 🟡 |
+| [`cybersecurity-roadmap`](https://github.com/ciphervinz/cybersecurity-roadmap) | Notes, labs and checkpoints | 🟡 |
 | `networking-notes` | Subnetting, protocols, lab write-ups | ⬜ |
 | `python-security-scripts` | Small defensive and learning tools | ⬜ |
 | `ctf-writeups` | How I solved it, and where I got stuck | ⬜ |
-| [`java-oop-learning-log`](https://github.com/codevinzae/java-oop-learning-log) | Java and OOP exercises | 🟡 |
-| [`cs50-sql`](https://github.com/codevinzae/cs50-sql) | CS50's SQL course work | 🟡 |
-| [`student-score-analyzer`](https://github.com/codevinzae/student-score-analyzer) | Java Swing lab activity | 🟡 |
+| [`java-oop-learning-log`](https://github.com/ciphervinz/java-oop-learning-log) | Java and OOP exercises | 🟡 |
+| [`cs50-sql`](https://github.com/ciphervinz/cs50-sql) | CS50's SQL course work | 🟡 |
+| [`student-score-analyzer`](https://github.com/ciphervinz/student-score-analyzer) | Java Swing lab activity | 🟡 |
 
 ## 🎯 Targets
 
@@ -104,9 +104,9 @@ flowchart LR
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ciphervinz&show_icons=true&theme=tokyonight)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ciphervinz&show_icons=true&theme=chartreuse-dark)
 
-![GitHub streak](https://streak-stats.demolab.com/?user=ciphervinz&theme=tokyonight)
+![GitHub streak](https://streak-stats.demolab.com/?user=ciphervinz&theme=chartreuse-dark)
 
 </div>
 
@@ -114,4 +114,4 @@ flowchart LR
 
 You can't defend what you don't understand. I'm building the foundation first, and picking a specialization once I've earned the right to choose.
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer)
+![footer](assets/footer.svg)
