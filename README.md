@@ -106,7 +106,7 @@ flowchart LR
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=codevinzae&show_icons=true&theme=tokyonight)
 
-![GitHub streak](https://streak-stats.demolab.com/?user=codevinzae&theme=tokyonight)
+![GitHub streak](https://streak-stats.demolab.com/?user=ciphervinz&theme=tokyonight)
 
 </div>
 
