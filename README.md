@@ -8,13 +8,13 @@
 
 <div align="center">
 
-## 👋 About Me
+##  About Me
 
 **Name:** Raphael Vinz Tiña
 
 **Studying:** BSIT @ CvSU CCAT 🇵🇭
 
-**Now learning:** 🌐 Networking · 🐧 Linux · 🔐 Security fundamentals
+**Now learning:**  Networking ·  Linux ·  Security fundamentals
 
 **Goal:** Build a strong foundation before picking a specialization
 
