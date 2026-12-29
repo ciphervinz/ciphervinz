@@ -53,7 +53,7 @@ flowchart LR
 | Popular suites (MS Office, iCloud, Google) | ⬜ |
 | Basics of computer networking | ⬜ |
 
-<sub>✅ done · 🟡 in progress · ⬜ queued</sub>
+<sub>✅ Done · 🟡 In progress · ⬜ Queued</sub>
 
 📍 **[See my full roadmap checklist →](https://github.com/ciphervinz/cybersecurity-roadmap/blob/main/ROADMAP.md)**
 
